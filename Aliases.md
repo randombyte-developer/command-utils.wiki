@@ -26,3 +26,5 @@ Another example: Shouting in the chat
     permission=shout
 }
 ```
+
+`{...}` is a `vararg`. It can only be used once in an alias, and if it is used then only at the end. It captures everything from its position until the end.
