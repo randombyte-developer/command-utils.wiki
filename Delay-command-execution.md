@@ -6,4 +6,6 @@
 
 Permission: `command-utils.delay`
 
-Example: `cu delay 2s *say This was delayed by 2 seconds!`
+`duration` is specified [like described here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-).
+
+Example: `cu delay 2s say This was delayed by 2 seconds!`
