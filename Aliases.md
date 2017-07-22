@@ -16,7 +16,8 @@ alias {
 ```
 
 When executing `/give me 30 minecraft:cookie` you get 30 cookies.
-Features learned:
+
+**Features learned**:
 - `$p` resolves to the player's name if a player is executing the command
 - `*` makes the command run as the console and therefore has all permissions, without `*` the command would be executed as the command source that executes the alias
 
@@ -29,5 +30,5 @@ Another example: Shouting in the chat
     permission=shout
 }
 ```
-
-`{...}` is a `vararg`. It can only be used once in an alias, and if it is used then only at the end. It captures everything from its position until the end.
+**Features learned**:
+- `{...}` is a `vararg`. It can only be used once in an alias, and if it is used then only at the end. It captures everything from its position until the end.
