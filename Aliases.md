@@ -15,7 +15,7 @@ alias {
 }
 ```
 
-When executing `/give me 30 minecraft:cookie` you get 30 cookies.
+When executing `/give me 30 minecraft:cookie` you get 30 cookies. You need the permission `give-me` to do that.
 
 **Features learned**:
 - `$p` resolves to the player's name if a player is executing the command
