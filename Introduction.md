@@ -39,3 +39,7 @@ A list of these commands:
 - `/cmdUtils has payed`
 
 [Read more about the condition commands]()
+
+### Other stuff
+
+There is the `execute-on-server-startup.conf` which executes the specified commands when the server boots up.
