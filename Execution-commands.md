@@ -1,4 +1,4 @@
-# Delayed
+### Delayed
 
 - `/cu execute delayed <duration> <command...>`
 
