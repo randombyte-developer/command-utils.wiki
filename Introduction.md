@@ -56,4 +56,4 @@ A list of these commands:
 
 ### Other stuff
 
-There is the `execute-on-server-startup.conf` which executes the specified commands when the server boots up.
+There is the `execute-on-server-startup.conf` which executes the specified commands when the server boots up: [Read more](https://github.com/randombyte-developer/command-utils/wiki/Execute-commands-at-server-startup)
