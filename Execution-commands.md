@@ -7,3 +7,5 @@
 Example: `/cu execute delayed 2s say This was delayed by 2 seconds!`
 
 Note: This does not persist between server restarts! So delays of `1d` or more are not recommended.
+
+### WhenOnline
