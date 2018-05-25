@@ -4,7 +4,7 @@
 /cu execute if <conditionCmd> <commands...>
 ```
 
-The `conditionCmd` is executed. If the returned `CommandResult` is `SUCCESS`, the following commands are executed.
+The `conditionCmd` is executed first. If the returned `CommandResult` is `SUCCESS`, the following commands are executed.
 You have to wrap all commands in the if command in `"` quotes:
 
 ```
