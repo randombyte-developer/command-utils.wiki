@@ -2,7 +2,7 @@
 
 Hi!
 
-You can get a quick overview about this plugin here: [Introduction](https://github.com/randombyte-developer/command-utils/wiki/Introduction)
+You can get a quick overview about this plugin here, I recommend reading it: [Introduction](https://github.com/randombyte-developer/command-utils/wiki/Introduction)
 
 You may want to install [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) for maximal use.
 
