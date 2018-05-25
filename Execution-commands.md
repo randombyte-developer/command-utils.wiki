@@ -62,4 +62,8 @@ The commands get executed in the order they were queued.
 /cu execute parsed <targetPlayerName>|<targetPlayerUuid> <command>
 ```
 
-Parses the given command against [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI). It replaces any placeholder, like `%player`. If you use the v4.5-pre-release on [this page](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI), you can even use `%user%` to target offline players.
+```
+/cu execute parsed KitCrafty *say The player name is %player%!
+```
+
+Parses the given command against [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI). It replaces any placeholder, like `%player%`. If you use the v4.5-pre-release on [this page](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI), you can even use `%user%` to target offline players.
