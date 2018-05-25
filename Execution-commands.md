@@ -9,3 +9,15 @@ Example: `/cu execute delayed 2s say This was delayed by 2 seconds!`
 Note: This does not persist between server restarts! So delays of `1d` or more are not recommended.
 
 ### WhenOnline
+
+- `/cu execute whenOnline <player> <command...>`
+
+This allows you to execute commands automatically when a player that is currently offline joins the server again. This may be useful for lottery-like use cases, the selected winner is offline but still has to receive his prize. This example would look like this:
+
+`/cu execute whenOnline KitCrafty *give $p minecraft:cookie 3`
+
+`$p` gets replaced by the target, here `KitCrafty`. The `*` makes the command to be executed by the console which has all permissions.
+
+If the player is online when `execute whenOnlince` is executed, the give command is executed right away. So you can wrap every command targeting a player in `execute whenOnline` to be safe that the player is online.
+
+The commands get executed in the order they were queued.
