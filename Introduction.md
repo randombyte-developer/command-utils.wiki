@@ -29,7 +29,7 @@ Aliases are basically new, user-defined commands. For example, an alias can trig
 }
 ```
 
-[Read more about aliases]()
+[Read more about aliases](https://github.com/randombyte-developer/command-utils/wiki/Aliases)
 
 ### The `execute` commands
 
