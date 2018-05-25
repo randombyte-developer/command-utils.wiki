@@ -1,18 +1,19 @@
 # Aliases
 
+The config is located at `config/command-utils/aliases.conf`.
+
 Example config:
 ``` hocon
-alias {
-    aliases {
-        "give me {0} {1}" {
-            commands=[
-                "*give $p {1} {0}",
-                "*say $p got {0} {1}!"
-            ]
-            permission=give-me
-        }
+aliases {
+    "give me {0} {1}" {
+        commands=[
+            "*give $p {1} {0}",
+            "*say $p got {0} {1}!"
+        ]
+        permission="give-me"
     }
 }
+
 ```
 
 When executing `/give me 30 minecraft:cookie` you get 30 cookies. You need the permission `give-me` to do that.
@@ -32,3 +33,5 @@ Another example: Shouting in the chat
 ```
 **Features learned**:
 - `{...}` is a `vararg`. It can only be used once in an alias, and if it is used then only at the end. It captures everything from its position until the end.
+
+If you have [PlaceholderAPI]() installed, you can used every placeholder in commands.
