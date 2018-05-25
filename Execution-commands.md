@@ -1,6 +1,6 @@
 # Delayed
 
-- `/cmdUtils execute delayed <duration> <command...>`
+- `/cu execute delayed <duration> <command...>`
 
 `duration` is specified [like described here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-).
 
