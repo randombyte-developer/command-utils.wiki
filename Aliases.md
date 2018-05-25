@@ -34,4 +34,4 @@ Another example: Shouting in the chat
 **Features learned**:
 - `{...}` is a `vararg`. It can only be used once in an alias, and if it is used then only at the end. It captures everything from its position until the end.
 
-If you have [PlaceholderAPI]() installed, you can used every placeholder in commands.
+If you have [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) installed, you can used every placeholder in commands.
