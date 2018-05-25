@@ -17,7 +17,7 @@ Longer example:
 
 ```
 /cu execute if "*cu has money KitCrafty 30" "*say KitCrafty has at least 30$" "*give KitCrafty minecraft:cookie 1" "*say and therefore he got one cookie"
-                 ^-- conditionCmd             ^-- actual cmd #1                 ^-- actual command #2                ^
+                 ^-- conditionCmd             ^-- actual command #1             ^-- actual command #2                ^
 ```
 
 
