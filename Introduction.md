@@ -7,7 +7,7 @@ Every command that start with `*` is executed as the console, and therefore as e
 
 Every command in any config or command in CommandUtils can contain placeholder from [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI).
 
-The individual commands of this plugin have specific permission node for each one of them. But in the end the console or an admin will execute the commands, so just grant the admins the permission `command-utils`. This gives access to every feature of CommandUtils.
+The individual commands of this plugin have specific permission nodes for each one of them. But in the end the console or an admin will execute the commands, so just grant the admins the permission `command-utils`. This gives access to every feature of CommandUtils.
 
 ### Aliases
 
