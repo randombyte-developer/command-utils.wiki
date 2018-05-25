@@ -4,6 +4,8 @@ Hi!
 
 You can get a quick overview about this plugin here: [Introduction](https://github.com/randombyte-developer/command-utils/wiki/Introduction)
 
+You may want to install [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) for maximal use.
+
 Here are detailed explanantions of each feature:
 - [Aliases](https://github.com/randombyte-developer/command-utils/wiki/Aliases)
 - [The `execution` commands]()
