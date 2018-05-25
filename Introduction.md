@@ -2,6 +2,10 @@
 
 This page will help you to understand the basic structure of the plugin.
 
+### General
+Every command that start with `*` is executed as the console, and therefore as every permission and can do everything.
+Every command in any config or command in CommandUtils can contain placeholder from [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI).
+
 ### Aliases
 
 Aliases are basically new, user-defined commands. For example, an alias can trigger the `/give` and `/say` command. This looks like this in the config:
