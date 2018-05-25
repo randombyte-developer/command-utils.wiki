@@ -52,7 +52,7 @@ A list of these commands:
 - `/cmdUtils has money`
 - `/cmdUtils has payed`
 
-[Read more about the condition commands]()
+[Read more about the condition commands](https://github.com/randombyte-developer/command-utils/wiki/Condition-commands)
 
 ### Other stuff
 
