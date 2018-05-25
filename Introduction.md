@@ -27,3 +27,15 @@ A list of these commands:
 - `/cmdUtils execute parsed`
 
 [Read more about the `execute` commands]()
+
+### The condition commands
+
+These type of commands are typically used in conjunction with the `/cmdUtils execute if` command. If the specified condition is met, the command returns a 'success signal'. This signal is a vanilla feedback of the executed command. It is named `CommandResult` in Sponge and used by vanilla comparators with command blocks.
+The great thing about the condition commands is that more can be added by other plugins and they can be still used by the `/cmdUtils execute if` command.
+A list of these commands:
+- `/cmdUtils is before`
+- `/cmdUtils is after`
+- `/cmdUtils has money`
+- `/cmdUtils has payed`
+
+[Read more about the condition commands]()
