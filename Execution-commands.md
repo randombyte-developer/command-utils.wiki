@@ -20,7 +20,7 @@ Longer example:
                  ^-- conditionCmd             ^-- actual command #1             ^-- actual command #2                ^-- actual command #3
 ```
 
-You can use any [`condition` command]() from this plugin or any other command from another plugin which returns a meaningful `CommandResult`. For further help you can ask me on [my discord](https://discord.gg/ZHZ9Z8T).
+You can use any [`condition` command](https://github.com/randombyte-developer/command-utils/wiki/Condition-commands) from this plugin or any other command from another plugin which returns a meaningful `CommandResult`. For further help you can ask me on [my discord](https://discord.gg/ZHZ9Z8T).
 
 You can also invert the returned `CommandResult`:
 
