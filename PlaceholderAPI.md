@@ -1,6 +1,6 @@
 # PlaceholderAPI
 
-PlaceholderAPI is a great tool! You can install it on your server to get even more use of CommandUtils.
+PlaceholderAPI is a great tool! You can install it on your server to get even more use of CommandUtils. Every command in any CommandUtils config or command can contain placeholders.
 
 For even more functionality, try out this pre-release, which adds the `%user%` placeholder. It allows you to refer to players which aren't on the server.
 
