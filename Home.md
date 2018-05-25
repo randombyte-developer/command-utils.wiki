@@ -10,5 +10,6 @@ Here are detailed explanantions of each feature:
 - [Aliases](https://github.com/randombyte-developer/command-utils/wiki/Aliases)
 - [The `execution` commands](https://github.com/randombyte-developer/command-utils/wiki/Execution-commands)
 - [The condition commands]()
+- [Executing commands at server startup](https://github.com/randombyte-developer/command-utils/wiki/Execute-commands-at-server-startup)
 
 ### For quick help [join my Discord server](https://discord.gg/ZHZ9Z8T).
