@@ -9,6 +9,12 @@ Every command in any config or command in CommandUtils can contain placeholder f
 
 The individual commands of this plugin have specific permission nodes for each one of them. But in the end the console or an admin will execute the commands, so just grant the admins the permission `command-utils`. This gives access to every feature of CommandUtils.
 
+The root commands are:
+- `/commandUtils`
+- `/cmdUtils`
+- `/cu`
+There is no difference between them. I always use `/cu` because it is shorter.
+
 ### Aliases
 
 Aliases are basically new, user-defined commands. For example, an alias can trigger the `/give` and `/say` command. This looks like this in the config:
