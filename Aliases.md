@@ -1,5 +1,3 @@
-# Aliases
-
 The config is located at `config/command-utils/aliases.conf`.
 
 Example config:
