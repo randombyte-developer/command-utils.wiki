@@ -1,8 +1,12 @@
 # CommandUtils wiki
 
+Hi!
 
+You can get a quick overview about this plugin here: [Introduction](https://github.com/randombyte-developer/command-utils/wiki/Introduction)
+
+Here are detailed explanantions of each feature:
 - [Aliases](https://github.com/randombyte-developer/command-utils/wiki/Aliases)
-- [Delay command execution](https://github.com/randombyte-developer/command-utils/wiki/Delay-command-execution)
-- [ExecuteWhenOnline](https://github.com/randombyte-developer/command-utils/wiki/ExecuteWhenOnline)
+- [The `execution` commands]()
+- [The condition commands]()
 
 ### For quick help [join my Discord server](https://discord.gg/ZHZ9Z8T).
