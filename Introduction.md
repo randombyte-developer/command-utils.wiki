@@ -14,3 +14,16 @@ Aliases are basically new, user-defined commands. For example, an alias can trig
   ]
 }
 ```
+
+[Read more about aliases]()
+
+### The `execute` commands
+
+These type of commands are altering the execution of commands. For example, the execution is delayed, or only done if a condition is met.
+A list of these commands:
+- `/cmdUtils execute whenOnline`
+- `/cmdUtils execute delayed`
+- `/cmdUtils execute if`
+- `/cmdUtils execute parsed`
+
+[Read more about the `execute` commands]()
