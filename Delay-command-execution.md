@@ -1,5 +1,3 @@
-# Delay command execution
-
 - `commandUtils delay <duration> <command...>`
 - `cmdUtils delay <duration> <command...>`
 - `cu delay <duration> <command...>`
