@@ -1,10 +1,10 @@
 # PlaceholderAPI
 
-PlaceholderAPI is a great tool! You can install it on your server to get even more use of CommandUtils. Every command in any CommandUtils config or command can contain placeholders.
+[PlaceholderAPI](https://ore.spongepowered.org/rojo8399/PlaceholderAPI) is a great tool! You can install it on your server to get even more use of CommandUtils. Every command in any CommandUtils config or command can contain placeholders.
 
 For even more functionality, try out this pre-release, which adds the `%user%` placeholder. It allows you to refer to players which aren't on the server.
 
-[v4.5-pre-randombyte](https://github.com/randombyte-developer/PlaceholderAPI/releases/tag/4.5-pre-randombyte)
+ ## [v4.5-pre-randombyte](https://github.com/randombyte-developer/PlaceholderAPI/releases/tag/4.5-pre-randombyte)
 
 If `KitCrafty` is online, this works:
 ```
