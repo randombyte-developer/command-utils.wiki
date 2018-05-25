@@ -1,6 +1,6 @@
-### Evaluating wealth
-
 Just try them out and learn. If you need help, contact me at [my discord](https://discord.gg/ZHZ9Z8T).
+
+### Evaluating wealth
 
 ```
 aliases {
