@@ -13,14 +13,6 @@ You have to wrap all commands in the if command in `"` quotes:
                  ^-- conditionCmd             ^-- actual command
 ```
 
-You can use any [`condition` command]() from this plugin or any other command from another plugin which returns a meaningful `CommandResult`. For further help you can ask me on [my discord](https://discord.gg/ZHZ9Z8T).
-
-You can also invert the returned `CommandResult`:
-
-```
-/cu execute if not ....
-```
-
 Longer example:
 
 ```
@@ -28,6 +20,13 @@ Longer example:
                  ^-- conditionCmd             ^-- actual command #1             ^-- actual command #2                ^-- actual command #3
 ```
 
+You can use any [`condition` command]() from this plugin or any other command from another plugin which returns a meaningful `CommandResult`. For further help you can ask me on [my discord](https://discord.gg/ZHZ9Z8T).
+
+You can also invert the returned `CommandResult`:
+
+```
+/cu execute if not ....
+```
 
 ### Delayed
 
