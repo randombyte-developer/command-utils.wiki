@@ -1,5 +1,7 @@
 ### Evaluating wealth
 
+Just try them out and learn. If you need help, contact me at [my discord]().
+
 ```
 aliases {
   "wealth {0}" {
