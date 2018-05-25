@@ -1,6 +1,6 @@
 Just try them out and learn. If you need help, contact me at [my discord](https://discord.gg/ZHZ9Z8T).
 
-If you want to use `"`  quote in other quotes, you have to 'escape' it using a `\` backslash: `\"`
+If you want to use a `"`  quote in other quotes, you have to 'escape' it using a `\` backslash: `\"`
 
 ### Evaluating wealth
 
