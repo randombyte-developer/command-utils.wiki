@@ -40,7 +40,7 @@ A list of these commands:
 - `/cmdUtils execute if`
 - `/cmdUtils execute parsed`
 
-[Read more about the `execute` commands]()
+[Read more about the `execute` commands](https://github.com/randombyte-developer/command-utils/wiki/Execution-commands)
 
 ### The condition commands
 
