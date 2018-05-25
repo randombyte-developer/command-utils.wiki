@@ -4,7 +4,7 @@
 
 For even more functionality, try out this pre-release, which adds the `%user%` placeholder. It allows you to refer to players which aren't on the server.
 
-## [v4.5-pre-randombyte](https://github.com/randombyte-developer/PlaceholderAPI/releases/tag/4.5-pre-randombyte)
+[v4.5-pre-randombyte](https://github.com/randombyte-developer/PlaceholderAPI/releases/tag/4.5-pre-randombyte)
 
 If `KitCrafty` is online, this works:
 ```
