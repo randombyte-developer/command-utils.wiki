@@ -19,7 +19,7 @@ Note: This does not persist between server restarts! So delays of `1d` or more a
 ### WhenOnline
 
 ```
-/cu execute whenOnline <player> <command...>
+/cu execute whenOnline <playerName>|<playerUuid> <command...>
 ```
 
 This allows you to execute commands automatically when a player that is currently offline joins the server again. This may be useful for lottery-like use cases, the selected winner is offline but still has to receive his prize. This example would look like this:
