@@ -1,6 +1,14 @@
+### If
+
+```
+/cu execute if <conditionCmd> <commands...>
+```
+
 ### Delayed
 
-- `/cu execute delayed <duration> <command...>`
+```
+/cu execute delayed <duration> <command...>
+```
 
 `duration` is specified [like described here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-).
 
@@ -10,7 +18,9 @@ Note: This does not persist between server restarts! So delays of `1d` or more a
 
 ### WhenOnline
 
-- `/cu execute whenOnline <player> <command...>`
+```
+/cu execute whenOnline <player> <command...>
+```
 
 This allows you to execute commands automatically when a player that is currently offline joins the server again. This may be useful for lottery-like use cases, the selected winner is offline but still has to receive his prize. This example would look like this:
 
@@ -21,3 +31,6 @@ This allows you to execute commands automatically when a player that is currentl
 If the player is online when `execute whenOnlince` is executed, the give command is executed right away. So you can wrap every command targeting a player in `execute whenOnline` to be safe that the player is online.
 
 The commands get executed in the order they were queued.
+
+### Parsed
+
