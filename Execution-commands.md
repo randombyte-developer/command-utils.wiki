@@ -1,4 +1,4 @@
-### If
+## If
 
 ```
 /cu execute if <conditionCmd> <commands...>
@@ -28,7 +28,7 @@ You can also invert the returned `CommandResult`:
 /cu execute if not ....
 ```
 
-### Delayed
+## Delayed
 
 ```
 /cu execute delayed <duration> <command>
@@ -40,7 +40,7 @@ Example: `/cu execute delayed 2s say This was delayed by 2 seconds!`
 
 Note: This does not persist between server restarts! So delays of `1d` or more are not recommended.
 
-### WhenOnline
+## WhenOnline
 
 ```
 /cu execute whenOnline <playerName>|<playerUuid> <command>
@@ -56,7 +56,7 @@ If the player is online when `execute whenOnlince` is executed, the give command
 
 The commands get executed in the order they were queued.
 
-### Parsed
+## Parsed
 
 ```
 /cu execute parsed <targetPlayerName>|<targetPlayerUuid> <command>
