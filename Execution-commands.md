@@ -6,7 +6,7 @@
 
 The `conditionCmd` is executed first. If the returned `CommandResult` is `SUCCESS`, the following commands are executed.
 
-You have to wrap all commands in the if command in `"` quotes:
+You have to wrap all commands in the `if` command in `"` quotes:
 
 ```
 /cu execute if "*cu has money KitCrafty 30" "*say KitCrafty has at least 30$"
