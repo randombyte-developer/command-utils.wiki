@@ -5,19 +5,21 @@ Context: The player won the lottery/a reward. The winner is not online.
 The reward command is
 
 ```
-/give %player% minecraft:cookie 5
+/give %user_name% minecraft:cookie 5
 ```
+
+We have to use the `%user_name%` placeholder here, because only that works for offline players. If we used `%player_name%` it would only work for online players, which defeats our intention. To use the offline placeholders, you need an unofficial build of PlaceholderAPI, found [here](https://github.com/randombyte-developer/PlaceholderAPI/releases).
 
 You delay the command until the player joins the next time
 
 ```
-/cu execute whenOnline %player% *give %player% minecraft:cookie 5
+/cu execute whenOnline %user_name% *give %user_name% minecraft:cookie 5
 ```
 
 This works fine. But you want to make the player only get their reward if they join in the next 3 days. So you use the `/cu execute if "*cu is before <timestamp> ...` command:
 
 ```
-/cu execute whenOnline %player% *cu execute if "*cu is before <timestamp>" "*give %player% minecraft:cookie 5"
+/cu execute whenOnline %user_name% *cu execute if "*cu is before <timestamp>" "*give %user_name% minecraft:cookie 5"
 ```
 
 But where do we get the `<timestamp>` from? We can use a [JavaScript Placeholder](https://github.com/rojo8399/PlaceholderAPI/wiki/JavaScript-placeholders). Here is an example for our use-case:
@@ -67,7 +69,7 @@ So now the placeholder `%javascript_timestamp%` takes [duration](https://github.
 This is our final command:
 
 ```
-/cu execute whenOnline %player% *cu execute "*cu is before %javascript_timestamp_3d%" "*give %player% minecraft:cookie 5"
+/cu execute whenOnline %user_name% *cu execute if "*cu is before %javascript_timestamp_8s%" "*give %user_name% minecraft:cookie 5""
 ```
 
 We can put that command anywhere: execute it manually, by a command block, by an alias or by another plugin.
@@ -76,9 +78,9 @@ If we would like to use it in an alias, we have to specify the winner player som
 
 ```
 aliases {
-    "give_reward {0}" {
+    "reward {0}" {
         commands=[
-            "*cu execute parsed {0} *cu execute whenOnline %player% *cu execute before %javascript_timestamp_3d% *give %player% minecraft:cookie 5"
+            "*cu execute parsed {0} *cu execute whenOnline %user_name% *cu execute if \"*cu is before %javascript_timestamp_8s%\" \"*give %user_name% minecraft:cookie 5\""
         ]
         permission="admin.give-reward"
     }
