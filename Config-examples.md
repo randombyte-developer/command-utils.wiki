@@ -13,6 +13,6 @@ string = """A cool string with "these" cool quotes!"""
 
 ### [Evaluating wealth](https://github.com/randombyte-developer/command-utils/wiki/Evaluating-wealth)
 
-### Simple buy command
+### [Simple buy command](https://github.com/randombyte-developer/command-utils/wiki/Simple-buy-command)
 
 ### [Limit command execution time(reward/lottery)](https://github.com/randombyte-developer/command-utils/wiki/Limit-command-execution)
