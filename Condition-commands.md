@@ -31,3 +31,11 @@ Returns `SUCCESS` if the player has as much money as specified or more.
 ```
 
 Returns `SUCCESS` if withdrawing the specified amount of money from the player's economy account was successful.
+
+## Has in hand
+
+```
+/cu has in hand <playerName>|<playerUuid> <item> [quantity = 1]
+```
+
+Returns `SUCCESS` if the player has the specified item in the main hand. If no quantity is given, it defaults to 1. If you set a higher quantity, the player must have at least that amount in the hand.
