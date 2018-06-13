@@ -10,7 +10,7 @@ If `KitCrafty` is online, this works:
 ```
 But when he is offline, the `%player%` placeholder won't resolve.
 
-To solve this, the v4.5-pre-release adds `%user%`:
+To solve this, the unofficial build adds `%user%`:
 ```
 /cmdUtils execute parsed KitCrafty *say %user% is cool!
 ```
