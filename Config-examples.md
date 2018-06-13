@@ -1,10 +1,11 @@
 Just try them out and learn. If you need help, contact me at [my discord](https://discord.gg/ZHZ9Z8T).
 
-If you want to use a `"`  quote in other quotes, you have to 'escape' it using a `\` backslash: `\"`
+If you want to use a `"` quote in other quotes, you have to 'escape' it using a `\` backslash: `\"`
 OR
 You can use triple quotes around a string and then you don't have to escape the inner quotes:
 
 ```
+string = "A cool string with \"these\" cool quotes!"
 string = """A cool string with "these" cool quotes!"""
 ```
 
@@ -43,4 +44,23 @@ aliases {
     cooldown="1h"
   }
 }
+```
+
+### Command execution time limit
+
+Context: The player won the lottery/a reward. The winner is not online.
+
+The reward command is
+
+```
+/give %player% minecraft:cookie 5
+```
+
+You delay the command until the player joins the next time
+
+```
+/cu execute whenOnline %player% *give %player% minecraft:cookie 5
+```
+
+```
 ```
