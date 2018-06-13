@@ -22,7 +22,7 @@ This works fine. But you want to make the player only get their reward if they j
 
 But where do we get the `<timestamp>` from? We can use a [JavaScript Placeholder](https://github.com/rojo8399/PlaceholderAPI/wiki/JavaScript-placeholders). Here is an example for our use-case:
 
-`config/placeholderapi/javascript/time.js`
+`config/placeholderapi/javascript/timestamp.js`
 ```
 function isEmpty(string) {
   return (!string || 0 === string.length());
@@ -60,4 +60,12 @@ with(new JavaImporter(java.lang, java.time, java.time.temporal, java.util, java.
   var format = new SimpleDateFormat("HH:mm:ss.SSS-dd.MM.yyyy");
   out = format.format(java.util.Date.from(time));
 }
+```
+
+So now the placeholder `%javascript_timestamp%` takes [duration]() argument and returns a `<timestamp>` which can be used in the `after` and `before` commands.
+
+This is our final command:
+
+```
+/cu execute before %javascript_timestamp_3d% *cu execute whenOnline %player% *give %player% minecraft:cookie 5
 ```
