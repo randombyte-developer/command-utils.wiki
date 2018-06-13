@@ -64,23 +64,23 @@ with(new JavaImporter(java.lang, java.time, java.time.temporal, java.util, java.
 }
 ```
 
-So now the placeholder `%javascript_timestamp%` takes [duration](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-) argument and returns a `<timestamp>` which can be used in the `after` and `before` commands.
+So now the placeholder `%javascript_timestamp%` takes a [duration](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-) argument and returns a `<timestamp>` which can be used in the `after` and `before` commands.
 
 This is our final command:
 
 ```
-/cu execute whenOnline %user_name% *cu execute if "*cu is before %javascript_timestamp_8s%" "*give %user_name% minecraft:cookie 5""
+/cu execute whenOnline %user_name% *cu execute if "*cu is before %javascript_timestamp_3d%" "*give %user_name% minecraft:cookie 5""
 ```
 
 We can put that command anywhere: execute it manually, by a command block, by an alias or by another plugin.
 
-If we would like to use it in an alias, we have to specify the winner player somehow. Our desired alias is `/reward <player>`. We use the [`/cu execute parsed ...`]() command to put the player into the commands:
+If we would like to use it in an alias, we have to specify the winner player somehow. Our desired alias is `/reward <player>`. We use the [`/cu execute parsed ...`](https://github.com/randombyte-developer/command-utils/wiki/Execution-commands#parsed) command to put the player into the commands:
 
 ```
 aliases {
     "reward {0}" {
         commands=[
-            "*cu execute parsed {0} *cu execute whenOnline %user_name% *cu execute if \"*cu is before %javascript_timestamp_8s%\" \"*give %user_name% minecraft:cookie 5\""
+            "*cu execute parsed {0} *cu execute whenOnline %user_name% *cu execute if \"*cu is before %javascript_timestamp_3d%\" \"*give %user_name% minecraft:cookie 5\""
         ]
         permission="admin.give-reward"
     }
