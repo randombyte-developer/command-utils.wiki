@@ -1,6 +1,6 @@
 If CommandUtils lets you specify an item, there are two ways how to do it:
 
-1. Use the normal fully qualified item names
+1. Use the normal fully qualified item names:
 
 ```
 minecraft:cookie
