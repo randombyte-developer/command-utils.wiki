@@ -16,6 +16,8 @@ HH:mm:ss.SSS-dd.MM.yyyy
 00:36:25.300-19.05.2018
 ```
 
+Tip: You may want to use [PlaceholderAPI]() for its JavaScript capabilities to generate a timestamp automatically, see [this example]().
+
 ## Has money
 
 ```
