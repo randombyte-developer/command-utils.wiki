@@ -43,3 +43,21 @@ Returns `SUCCESS` if withdrawing the specified amount of money from the player's
 Returns `SUCCESS` if the player has the specified item in the main hand. [Read this](https://github.com/randombyte-developer/command-utils/wiki/Item-definition) to learn more how you can specify an item.
 
 If no quantity is given, it defaults to 1. If you set a higher quantity, the player must have at least that amount in the hand.
+
+## Has given from hand
+
+```
+/cu has given from hand <playerName>|<playerUuid> <item> [quantity = 1]
+```
+
+It is the same as `/cu has in hand ...` but also removes the specified item from the player hand. This is useful for 'shop sell' commands. [Read this](https://github.com/randombyte-developer/command-utils/wiki/Item-definition) to learn more how you can specify an item.
+
+If no quantity is given, it defaults to 1. If you set a higher quantity, the player must have at least that amount in the hand.
+
+## Has permission
+
+```
+/cu has permission <playerName>|<playerUuid> <permission>
+```
+
+Returns `SUCCESS` if the player has the specified permission.
