@@ -1,7 +1,9 @@
 Just try them out and learn. But please read the wiki pages about the used commands first to understand what's going on. If you need help, contact me at [my discord](https://discord.gg/ZHZ9Z8T).
 
 If you want to use a `"` quote in other quotes, you have to 'escape' it using a `\` backslash: `\"`
+
 OR
+
 You can use triple quotes around a string and then you don't have to escape the inner quotes:
 
 ```
