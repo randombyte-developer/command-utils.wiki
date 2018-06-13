@@ -27,7 +27,7 @@ Returns `SUCCESS` if the player has as much money as specified or more.
 ## Has payed
 
 ```
-/cu has payer <playerName>|<playerUuid> <money>
+/cu has payed <playerName>|<playerUuid> <money>
 ```
 
 Returns `SUCCESS` if withdrawing the specified amount of money from the player's economy account was successful.
