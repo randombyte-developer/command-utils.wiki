@@ -1,4 +1,4 @@
-Context: The player won the lottery/a reward. The winner is not online.
+Context: The player won the lottery/a reward. The winner is not online but we still want him to receive the rewards.
 
 The reward command is
 
