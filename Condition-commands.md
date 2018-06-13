@@ -1,4 +1,4 @@
-Condition commands should be used with the [`/cu execute if ...`]() command.
+Condition commands should be used with the [`/cu execute if ...`](https://github.com/randombyte-developer/command-utils/wiki/Execution-commands) command.
 
 ## Is before & after
 
