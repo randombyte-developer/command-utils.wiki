@@ -17,7 +17,7 @@ You delay the command until the player joins the next time
 This works fine. But you want to make the player only get their reward if they join in the next 3 days. So you use the `/cu execute before ...` command:
 
 ```
-/cu execute before <timestamp> *cu execute whenOnline %player% *give %player% minecraft:cookie 5
+/cu execute whenOnline %player% *cu execute before <timestamp> *give %player% minecraft:cookie 5
 ```
 
 But where do we get the `<timestamp>` from? We can use a [JavaScript Placeholder](https://github.com/rojo8399/PlaceholderAPI/wiki/JavaScript-placeholders). Here is an example for our use-case:
@@ -67,5 +67,20 @@ So now the placeholder `%javascript_timestamp%` takes [duration](https://github.
 This is our final command:
 
 ```
-/cu execute before %javascript_timestamp_3d% *cu execute whenOnline %player% *give %player% minecraft:cookie 5
+/cu execute whenOnline %player% *cu execute before %javascript_timestamp_3d% *give %player% minecraft:cookie 5
+```
+
+We can put that command anywhere: execute it manually, by a command block, by an alias or by another plugin.
+
+If we would like to use it in an alias, we have to specify the winner player somehow. Our desired alias is `/reward <player>`. We use the [`/cu execute parsed ...`]() command to put the player into the commands:
+
+```
+aliases {
+    "give_reward {0}" {
+        commands=[
+            "*cu execute parsed {0} *cu execute whenOnline %player% *cu execute before %javascript_timestamp_3d% *give %player% minecraft:cookie 5"
+        ]
+        permission="admin.give-reward"
+    }
+}
 ```
