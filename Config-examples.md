@@ -62,5 +62,10 @@ You delay the command until the player joins the next time
 /cu execute whenOnline %player% *give %player% minecraft:cookie 5
 ```
 
+This works fine. But you want to make the player only get their reward if they join in the next 3 days. So you use the `/cu execute before ...` command:
+
 ```
+/cu execute before <timestamp> *cu execute whenOnline %player% *give %player% minecraft:cookie 5
 ```
+
+But where do we get the <timestamp> from? We can use a [JavaScript Placeholder]().
