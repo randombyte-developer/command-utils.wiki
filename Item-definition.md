@@ -9,9 +9,9 @@ minecraft:stone
 pixelmon:master_ball
 ```
 
-2. Use a [ByteItems]() definition. You have to install ByteItems first.
+2. Use a [ByteItems](https://ore.spongepowered.org/RandomByte/ByteItems) definition. You have to install ByteItems first.
 
-Save an item using `/byteItems save <id>` and re-use it in the CommandUtils context. You can read more on the [ByteItems wiki]().
+Save an item using `/byteItems save <id>` and re-use it in the CommandUtils context. You can read more on the [ByteItems wiki](https://github.com/randombyte-developer/byte-items/wiki).
 
 ```
 byte-items:test1
