@@ -1,5 +1,3 @@
-### Command execution time limit
-
 Context: The player won the lottery/a reward. The winner is not online.
 
 The reward command is
