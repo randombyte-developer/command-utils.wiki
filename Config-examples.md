@@ -46,4 +46,4 @@ aliases {
 }
 ```
 
-### [Limit command execution time(reward/lottery)]()
+### [Limit command execution time(reward/lottery)](https://github.com/randombyte-developer/command-utils/wiki/Limit-command-execution)
