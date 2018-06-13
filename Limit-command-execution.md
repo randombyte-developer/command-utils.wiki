@@ -14,7 +14,7 @@ You delay the command until the player joins the next time
 /cu execute whenOnline %user_name% *give %user_name% minecraft:cookie 5
 ```
 
-This works fine. But you want to make the player only gets the rewards if he joins in the next 3 days. So you use the `/cu execute if "*cu is before <timestamp> ...` command:
+This works fine. But you want to make the player only get the rewards if he joins in the next 3 days. So you use the `/cu execute if "*cu is before <timestamp> ...` command:
 
 ```
 /cu execute whenOnline %user_name% *cu execute if "*cu is before <timestamp>" "*give %user_name% minecraft:cookie 5"
