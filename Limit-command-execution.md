@@ -62,7 +62,7 @@ with(new JavaImporter(java.lang, java.time, java.time.temporal, java.util, java.
 }
 ```
 
-So now the placeholder `%javascript_timestamp%` takes [duration]() argument and returns a `<timestamp>` which can be used in the `after` and `before` commands.
+So now the placeholder `%javascript_timestamp%` takes [duration](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-) argument and returns a `<timestamp>` which can be used in the `after` and `before` commands.
 
 This is our final command:
 
