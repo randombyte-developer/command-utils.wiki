@@ -1,3 +1,5 @@
+Condition commands should be used with the [`/cu execute if ...`]() command.
+
 ## Is before & after
 
 ```
