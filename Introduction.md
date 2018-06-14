@@ -51,6 +51,9 @@ A list of these commands:
 - `/cmdUtils is after`
 - `/cmdUtils has money`
 - `/cmdUtils has payed`
+- `/cmdUtils has in hand`
+- `/cmdUtils has given from hand`
+- `/cmdUtils has permission`
 
 [Read more about the condition commands](https://github.com/randombyte-developer/command-utils/wiki/Condition-commands)
 
