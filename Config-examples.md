@@ -16,3 +16,5 @@ string = """A cool string with "these" cool quotes!"""
 ### [Simple buy command](https://github.com/randombyte-developer/command-utils/wiki/Simple-buy-command)
 
 ### [Limit command execution time(reward/lottery)](https://github.com/randombyte-developer/command-utils/wiki/Limit-command-execution)
+
+### [Simple backup scheduler](https://github.com/randombyte-developer/command-utils/wiki/Simple-backup-scheduler)
