@@ -3,7 +3,7 @@
 This page will help you to understand the basic structure of the plugin.
 
 ### General
-Every command that starts with `*` is executed as the console, and therefore as every permission and can do everything.
+Every command that starts with `*` is executed by the console, and therefore has every permission and can do everything.
 
 Every command in any config or command in CommandUtils can contain placeholder from [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI).
 
