@@ -12,6 +12,6 @@ Here are detailed explanations of each feature:
 - [The condition commands](https://github.com/randombyte-developer/command-utils/wiki/Condition-commands)
 - [Executing commands at server startup](https://github.com/randombyte-developer/command-utils/wiki/Execute-commands-at-server-startup)
 
-### [Config examples](https://github.com/randombyte-developer/command-utils/wiki/Config-examples)
+ ======> ### [Config examples](https://github.com/randombyte-developer/command-utils/wiki/Config-examples)
 
 ### For quick help [join my Discord server](https://discord.gg/ZHZ9Z8T).
