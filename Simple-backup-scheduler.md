@@ -6,6 +6,7 @@ aliases {
     backup {
         commands=[
             "*say Doing backup...",
+            "*backupPlugin startBackup"
             "*cu execute delayed 10m backup"
         ]
         permission="admin.backup"
