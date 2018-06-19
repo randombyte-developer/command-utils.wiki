@@ -1,1 +1,1 @@
-Just put the commands to be executed into `execute-on-startup.conf`.
+Just put the commands to be executed into `execute-on-server-startup.conf`.
