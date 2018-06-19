@@ -16,7 +16,7 @@ HH:mm:ss.SSS-dd.MM.yyyy
 00:36:25.300-19.05.2018
 ```
 
-Tip: You may want to use [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) for its JavaScript capabilities to generate a timestamp automatically, see [this example]().
+Tip: You may want to use [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) for its JavaScript capabilities to generate a timestamp automatically, see [this example](https://github.com/randombyte-developer/command-utils/wiki/Limit-command-execution).
 
 ## Has money
 
