@@ -6,7 +6,7 @@ You can get a quick overview about this plugin here, I recommend reading it: [In
 
 You may want to install [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) for maximal use.
 
-Here are detailed explanantions of each feature:
+Here are detailed explanations of each feature:
 - [Aliases](https://github.com/randombyte-developer/command-utils/wiki/Aliases)
 - [The `execution` commands](https://github.com/randombyte-developer/command-utils/wiki/Execution-commands)
 - [The condition commands](https://github.com/randombyte-developer/command-utils/wiki/Condition-commands)
