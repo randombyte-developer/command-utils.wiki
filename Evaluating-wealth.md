@@ -17,3 +17,5 @@ aliases {
 }
 
 ```
+
+Execute like: `/wealth <player>`
