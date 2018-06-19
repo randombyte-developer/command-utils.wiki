@@ -1,1 +1,1 @@
-Specify commands in the config, documentation yet to be finished.
+Just put the commands to be executed into `execute-on-startup.conf`.
