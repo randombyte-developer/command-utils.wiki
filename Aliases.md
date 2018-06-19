@@ -5,8 +5,8 @@ Example config:
 aliases {
     "give me {0} {1}" {
         commands=[
-            "*give $p {1} {0}",
-            "*say $p got {0} {1}!"
+            "*give %player% {1} {0}",
+            "*say %player% got {0} {1}!"
         ]
         permission="give-me"
     }
@@ -17,14 +17,14 @@ aliases {
 When executing `/give me 30 minecraft:cookie` you get 30 cookies. You need the permission `give-me` to do that.
 
 **Features learned**:
-- `$p` resolves to the player's name if a player is executing the command
+- `%player%` resolves to the player's name if a player is executing the command
 - `*` makes the command run as the console and therefore has all permissions, without `*` the command would be executed as the command source that executes the alias
 
 Another example: Shouting in the chat
 ```
 "shout {...}" {
     commands=[
-        "*tellraw @a [\"\",{\"text\":\"<$p> \"},{\"text\":\"{...}\",\"bold\":true}]"
+        """*tellraw @a ["",{"text":"<%player%> "},{"text\":"{...}","bold":true}]"""
     ]
     permission=shout
 }
