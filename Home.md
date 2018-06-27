@@ -14,4 +14,6 @@ Here are detailed explanations of each feature:
 
 ### ===== [Config examples](https://github.com/randombyte-developer/command-utils/wiki/Config-examples) =====
 
+Also interesting: [Note about the workaround of a Sponge bug](https://github.com/randombyte-developer/command-utils/wiki/Workaround-for-a-Sponge-bug)
+
 ### For quick help [join my Discord server](https://discord.gg/ZHZ9Z8T).
