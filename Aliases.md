@@ -11,7 +11,6 @@ aliases {
         permission="give-me"
     }
 }
-
 ```
 
 When executing `/give me 30 minecraft:cookie` you get 30 cookies. You need the permission `give-me` to do that.
@@ -33,3 +32,20 @@ Another example: Shouting in the chat
 - `{...}` is a `vararg`. It can only be used once in an alias, and if it is used then only at the end. It captures everything from its position until the end.
 
 If you have [PlaceholderAPI](https://github.com/randombyte-developer/command-utils/wiki/PlaceholderAPI) installed, you can used every placeholder in commands.
+
+### Cooldowns
+
+```
+aliases {
+    "give me {0} {1}" {
+        commands=[
+            "*give %player% {1} {0}",
+            "*say %player% got {0} {1}!"
+        ]
+        permission="give-me"
+        cooldown="1h"
+    }
+}
+```
+
+Easy as that. Specify cooldowns as [explained here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations).
