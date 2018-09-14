@@ -23,7 +23,7 @@ Another example: Shouting in the chat
 ```
 "shout {...}" {
     commands=[
-        """*tellraw @a ["",{"text":"<%player%> "},{"text\":"{...}","bold":true}]"""
+        """*tellraw @a ["",{"text":"<%player%> "},{"text":"{...}","bold":true}]"""
     ]
     permission=shout
 }
