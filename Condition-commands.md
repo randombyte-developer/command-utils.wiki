@@ -68,4 +68,4 @@ Returns `SUCCESS` if the player has the specified permission.
 /cu has chance <chance>
 ```
 
-Returns `SUCCESS` if the outcome of the random chance generator. The `chance` must be between `0.0` and `1.0`. `0.8` means `80%`.
+Returns the outcome of the random chance generator. The `chance` must be between `0.0` and `1.0`. `0.8` means `80%`.
