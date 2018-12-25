@@ -61,3 +61,11 @@ If no quantity is given, it defaults to 1. If you set a higher quantity, the pla
 ```
 
 Returns `SUCCESS` if the player has the specified permission.
+
+## Has chance
+
+```
+/cu has chance <chance>
+```
+
+Returns `SUCCESS` if the outcome of the random chance generator. The `chance` must be between `0.0` and `1.0`. `0.8` means `80%`.
