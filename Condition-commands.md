@@ -50,9 +50,29 @@ If no quantity is given, it defaults to 1. If you set a higher quantity, the pla
 /cu has given from hand <playerName>|<playerUuid> <item> [quantity = 1]
 ```
 
-It is the same as `/cu has in hand ...` but also removes the specified item from the player hand. This is useful for 'shop sell' commands. [Read this](https://github.com/randombyte-developer/command-utils/wiki/Item-definition) to learn more how you can specify an item.
+It is the same as `/cu has in hand ...` but also removes the specified item from the player's hand. This is useful for 'shop sell' commands. [Read this](https://github.com/randombyte-developer/command-utils/wiki/Item-definition) to learn more how you can specify an item.
 
 If no quantity is given, it defaults to 1. If you set a higher quantity, the player must have at least that amount in the hand.
+
+## Has in inventory
+
+```
+/cu has in inventory <playerName>|<playerUuid> <item> [quantity = 1]
+```
+
+Returns `SUCCESS` if the player has the specified item in the inventory. [Read this](https://github.com/randombyte-developer/command-utils/wiki/Item-definition) to learn more how you can specify an item.
+
+If no quantity is given, it defaults to 1. If you set a higher quantity, the player must have at least that amount in the inventory.
+
+## Has given from inventory
+
+```
+/cu has given from inventory <playerName>|<playerUuid> <item> [quantity = 1]
+```
+
+It is the same as `/cu has in inventory ...` but also removes the specified item from the player's inventory. [Read this](https://github.com/randombyte-developer/command-utils/wiki/Item-definition) to learn more how you can specify an item.
+
+If no quantity is given, it defaults to 1. If you set a higher quantity, the player must have at least that amount in the inventory.
 
 ## Has permission
 
