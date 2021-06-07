@@ -16,7 +16,7 @@ aliases {
 When executing `/give me 30 minecraft:cookie` you get 30 cookies. You need the permission `give-me` to do that.
 
 **Features learned**:
-- `%player%` resolves to the player's name if a player is executing the command
+- You can use placeholders in aliases, such as `%player%` resolving to the player's name when executed by a player
 - `*` makes the command run as the console and therefore has all permissions, without `*` the command would be executed as the command source that executes the alias
 
 Another example: Shouting in the chat
